@@ -1,0 +1,13 @@
+# This repo sits in the Windows home directory, so ignore everything by default
+*
+
+# Keep Git metadata and project files only
+!.gitignore
+!src/
+!src/**
+!package.json
+!next-env.d.ts
+!next.config.mjs
+!postcss.config.mjs
+!tailwind.config.ts
+!tsconfig.json
