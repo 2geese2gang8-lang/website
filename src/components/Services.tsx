@@ -40,7 +40,7 @@ export function Services() {
             </h2>
             <p className="mt-3 text-2xl sm:text-3xl lg:text-4xl font-semibold max-w-xl">
               Everything you need to{" "}
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-accent.blue to-accent.purple">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-accent-blue to-accent-purple">
                 make your visuals unforgettable
               </span>
               .

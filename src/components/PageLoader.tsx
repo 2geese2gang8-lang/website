@@ -25,7 +25,7 @@ export function PageLoader() {
               initial={{ opacity: 0, scale: 0.6, y: 12 }}
               animate={{ opacity: 1, scale: 1, y: 0 }}
               transition={{ duration: 0.7, ease: [0.23, 1, 0.32, 1] }}
-              className="relative h-16 w-16 rounded-2xl bg-gradient-to-tr from-accent.blue to-accent.purple shadow-[0_0_60px_rgba(59,130,246,0.9)]"
+              className="relative h-16 w-16 rounded-2xl bg-gradient-to-tr from-accent-blue to-accent-purple shadow-[0_0_60px_rgba(59,130,246,0.9)]"
             >
               <motion.div
                 className="absolute inset-2 rounded-xl border border-white/20"
@@ -51,7 +51,7 @@ export function PageLoader() {
                   initial={{ x: "-100%" }}
                   animate={{ x: "0%" }}
                   transition={{ duration: 1.4, ease: [0.45, 0, 0.55, 1] }}
-                  className="h-full w-full bg-gradient-to-r from-accent.blue via-white to-accent.purple"
+                  className="h-full w-full bg-gradient-to-r from-accent-blue via-white to-accent-purple"
                 />
               </div>
             </div>

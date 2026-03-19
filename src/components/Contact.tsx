@@ -27,7 +27,7 @@ export function Contact() {
           </h2>
           <p className="text-2xl sm:text-3xl lg:text-4xl font-semibold">
             Ready when the{" "}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-accent.blue to-accent.purple">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-accent-blue to-accent-purple">
               brief deserves cinema
             </span>
             .
@@ -58,9 +58,9 @@ export function Contact() {
                 href={social.href}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-1.5 tracking-[0.2em] uppercase hover:border-accent.purple/50 hover:bg-accent.purple/10 transition-colors"
+                className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-1.5 tracking-[0.2em] uppercase hover:border-accent-purple/50 hover:bg-accent-purple/10 transition-colors"
               >
-                <span className="h-1.5 w-1.5 rounded-full bg-accent.blue" />
+                <span className="h-1.5 w-1.5 rounded-full bg-accent-blue" />
                 {social.label}
               </a>
             ))}

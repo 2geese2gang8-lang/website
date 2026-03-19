@@ -19,7 +19,7 @@ export function Hero() {
 
       <div className="relative z-10 flex w-full max-w-6xl flex-col items-start gap-10 pb-24 pt-28">
         <div className="inline-flex items-center gap-3 rounded-full border border-white/10 bg-black/40 px-4 py-1.5 text-[11px] font-medium tracking-[0.28em] uppercase text-white/65 backdrop-blur-md">
-          <span className="h-1.5 w-1.5 rounded-full bg-accent.purple shadow-[0_0_15px_rgba(168,85,247,0.9)]" />
+          <span className="h-1.5 w-1.5 rounded-full bg-accent-purple shadow-[0_0_15px_rgba(168,85,247,0.9)]" />
           Cinematic Video Editor
           <span className="text-white/30">•</span>
           Available for select collaborations
@@ -34,7 +34,7 @@ export function Hero() {
               className="text-5xl sm:text-6xl lg:text-7xl xl:text-8xl font-black tracking-tight leading-[0.9] font-display"
             >
               MIKE
-              <span className="block text-transparent bg-clip-text bg-gradient-to-r from-white via-accent.purple to-accent.blue">
+              <span className="block text-transparent bg-clip-text bg-gradient-to-r from-white via-accent-purple to-accent-blue">
                 THE EDITOR
               </span>
             </motion.h1>

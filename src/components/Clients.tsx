@@ -45,7 +45,7 @@ export function Clients() {
                 key={`${client}-${index}`}
                 className="flex items-center gap-3 text-xs uppercase tracking-[0.26em]"
               >
-                <span className="h-px w-6 bg-gradient-to-r from-accent.blue/40 via-white/60 to-accent.purple/50" />
+                <span className="h-px w-6 bg-gradient-to-r from-accent-blue/40 via-white/60 to-accent-purple/50" />
                 <span>{client}</span>
               </div>
             ))}

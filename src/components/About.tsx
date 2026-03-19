@@ -22,7 +22,7 @@ export function About() {
           </h2>
           <p className="text-2xl sm:text-3xl lg:text-[2rem] font-medium leading-snug text-white max-w-xl">
             I don&apos;t just edit videos. I{" "}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-accent.purple to-accent.blue">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-accent-purple to-accent-blue">
               engineer emotion, rhythm, and impact
             </span>{" "}
             for brands and creators who want their visuals to feel like cinema.
@@ -36,7 +36,7 @@ export function About() {
           transition={{ delay: 0.1, duration: 0.9, ease: [0.23, 1, 0.32, 1] }}
           className="glass relative mt-4 max-w-md rounded-3xl p-6 sm:p-7 lg:ml-auto"
         >
-          <div className="absolute -top-8 right-6 h-16 w-16 rounded-2xl bg-gradient-to-tr from-accent.blue/60 to-accent.purple shadow-[0_0_35px_rgba(56,189,248,0.8)] blur-sm" />
+          <div className="absolute -top-8 right-6 h-16 w-16 rounded-2xl bg-gradient-to-tr from-accent-blue/60 to-accent-purple shadow-[0_0_35px_rgba(56,189,248,0.8)] blur-sm" />
           <div className="relative space-y-4 text-sm text-white/70">
             <p>
               Every frame, cut, and transition is designed to guide attention,

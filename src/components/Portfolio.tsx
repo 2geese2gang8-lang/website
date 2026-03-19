@@ -92,7 +92,7 @@ export function Portfolio() {
             </h2>
             <p className="mt-3 text-2xl sm:text-3xl lg:text-4xl font-semibold">
               Edits designed to{" "}
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-accent.blue to-accent.purple">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-accent-blue to-accent-purple">
                 be felt
               </span>
               , not just watched.
@@ -113,7 +113,7 @@ export function Portfolio() {
                   {isActive && (
                     <motion.span
                       layoutId="portfolio-filter-pill"
-                      className="absolute inset-0 rounded-full bg-gradient-to-r from-accent.blue to-accent.purple shadow-[0_0_35px_rgba(56,189,248,0.6)]"
+                      className="absolute inset-0 rounded-full bg-gradient-to-r from-accent-blue to-accent-purple shadow-[0_0_35px_rgba(56,189,248,0.6)]"
                       transition={{ type: "spring", stiffness: 350, damping: 30 }}
                     />
                   )}
@@ -143,7 +143,7 @@ export function Portfolio() {
                 <button
                   type="button"
                   onClick={() => setActiveProjectId(project.id)}
-                  className="block w-full text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-accent.blue/70 focus-visible:ring-offset-2 focus-visible:ring-offset-black/60 rounded-2xl"
+                  className="block w-full text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-blue/70 focus-visible:ring-offset-2 focus-visible:ring-offset-black/60 rounded-2xl"
                   aria-label={`Open ${project.title}`}
                 >
                   <div className="relative aspect-video overflow-hidden">
@@ -161,7 +161,7 @@ export function Portfolio() {
                     className="absolute inset-0 flex items-center justify-center"
                   >
                     <div className="flex h-14 w-14 items-center justify-center rounded-full bg-black/70 ring-2 ring-white/40 backdrop-blur-md">
-                      <div className="h-10 w-10 rounded-full bg-gradient-to-tr from-accent.blue to-accent.purple flex items-center justify-center shadow-[0_0_40px_rgba(59,130,246,0.9)]">
+                      <div className="h-10 w-10 rounded-full bg-gradient-to-tr from-accent-blue to-accent-purple flex items-center justify-center shadow-[0_0_40px_rgba(59,130,246,0.9)]">
                         <span className="ml-0.5 text-xs font-semibold">▶</span>
                       </div>
                     </div>
